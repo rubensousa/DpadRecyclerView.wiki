@@ -13,7 +13,7 @@ KeyEvents.pressDown(times = 5)
 KeyEvents.pressUp(times = 5, delay = 50)
 ```
 
-`DisableIdleTimeoutRule` is a rule useful for removing any artificial delays when injecting key events into the test application.
+`DisableIdleTimeoutRule` is a rule useful for removing any artificial delays produced automatically by UiAutomator when injecting key events into the test application.
 
 ```kotlin
 class UiTest() {
