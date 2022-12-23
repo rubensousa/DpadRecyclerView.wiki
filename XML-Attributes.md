@@ -76,6 +76,6 @@ Or create individual styles:
     <item name="android:orientation">vertical</item>
     <item name="dpadRecyclerViewChildAlignmentOffsetRatio">0.5f</item>
     <item name="dpadRecyclerViewParentAlignmentEdge">min_max</item>
-    <item name="dpadRecyclerViewParentAlignmentOffsetRatio">0.0f</item>
+    <item name="dpadRecyclerViewParentAlignmentOffsetRatio">0.5f</item>
 </style>
 ```
