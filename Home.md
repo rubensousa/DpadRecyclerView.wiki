@@ -1,1 +1,1 @@
-Welcome to the DpadRecyclerView wiki!
+See the official website for documentation: https://rubensousa.github.io/DpadRecyclerView/
